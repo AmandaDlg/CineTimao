@@ -1,0 +1,62 @@
+body {
+    color: rgb(0, 0, 0);
+    background:rgb(0, 0, 0);
+    margin:0px;
+    font-family: "Rubik Distressed", system-ui;
+    margin-bottom: 100px;
+}
+
+header{
+border-bottom: solid 2px rgb(202, 25, 25);
+padding: 20px;
+font-size: 32px;
+color: rgb(202, 25, 25);
+}
+.chamada {
+    background: rgb(255, 255, 255);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content:center;
+}
+
+.chamada-texto{
+margin-right: 10%;
+}
+
+h1{
+font-size: 30px;
+}
+
+p {
+    font-size: 20px;
+}
+img{
+    height:200px
+}
+
+.categoria-videos {
+    display: flex;
+    overflow-x: auto; 
+    gap: 20px
+}
+
+.categoria {
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: 50px;
+}
+
+.categoria-videos img{
+    opacity: 0.5;
+}
+.categoria-videos img:hover {
+    opacity: 1.0;
+    border: 1px solid rgb(85, 12, 12)
+}
+
+.categoria h3{
+    color: rgb(167, 30, 30);
+    font-family: "Press Start 2P", system-ui;
+    font-size: 100%;
+}
